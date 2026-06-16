@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "maya-mcp": {
+      "command": "node",
+      "args": ["c:\\Users\\yuukinoa\\Desktop\\mcp\\dist\\server.js"],
+      "env": {
+        "MAYA_MCP_MAYA_EXE": "D:\\software\\Maya2025\\bin\\maya.exe"
+      }
+    }
+  }
+}
+

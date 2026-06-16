@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.vitest/
+.tmp/
+outputs/
+*.log
+__pycache__/
+*.pyc

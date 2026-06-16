@@ -1,0 +1,28 @@
+{
+  "name": "maya-mcp",
+  "version": "0.1.0",
+  "description": "Local stdio MCP server for controlling Autodesk Maya 2025.",
+  "type": "module",
+  "bin": {
+    "maya-mcp": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run test:ts && npm run test:python",
+    "test:ts": "vitest run",
+    "test:python": "python -m unittest discover -s tests/python",
+    "smoke": "node dist/smoke/maya-smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
